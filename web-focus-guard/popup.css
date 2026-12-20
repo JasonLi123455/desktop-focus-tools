@@ -1,0 +1,169 @@
+:root {
+  color-scheme: light;
+  font-family: "Microsoft YaHei UI", "Microsoft YaHei", system-ui, sans-serif;
+  background: #f6f8f6;
+  color: #17312e;
+}
+
+body {
+  width: 370px;
+  margin: 0;
+}
+
+main {
+  padding: 20px;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+h1, p {
+  margin: 0;
+}
+
+h1 {
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.control {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 14px;
+  border: 1px solid #d7e0da;
+  border-radius: 12px;
+  background: #fff;
+  cursor: pointer;
+}
+
+.label, .state {
+  display: block;
+}
+
+.label {
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.state {
+  margin-top: 3px;
+  color: #516761;
+  font-size: 12px;
+}
+
+.control:has(input:checked) .state {
+  color: #176652;
+}
+
+input {
+  box-sizing: border-box;
+  display: grid;
+  align-items: center;
+  flex: 0 0 44px;
+  width: 44px;
+  height: 26px;
+  margin: 0;
+  padding: 3px;
+  appearance: none;
+  border: 1px solid transparent;
+  border-radius: 20px;
+  background: #60736d;
+  cursor: pointer;
+}
+
+input::before {
+  content: "";
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #fff;
+}
+
+input:checked {
+  background: #176652;
+}
+
+input:checked::before {
+  transform: translateX(18px);
+}
+
+input:focus-visible {
+  outline: 2px solid #176652;
+  outline-offset: 3px;
+}
+
+input:disabled {
+  opacity: .6;
+  cursor: default;
+}
+
+.help, .error {
+  margin-top: 10px;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.help { color: #516761; }
+.error { color: #9d2929; }
+
+#blacklist-form {
+  margin-top: 16px;
+}
+
+#blacklist-form .help {
+  margin-top: 5px;
+}
+
+#blacklist {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  margin-top: 8px;
+  padding: 9px;
+  resize: vertical;
+  border: 1px solid #d7e0da;
+  border-radius: 8px;
+  background: #fff;
+  color: inherit;
+  font: 12px/1.5 Consolas, monospace;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+button {
+  padding: 7px 11px;
+  border: 1px solid #176652;
+  border-radius: 8px;
+  background: #176652;
+  color: #fff;
+  font: inherit;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+#blacklist:focus-visible, button:focus-visible {
+  outline: 2px solid #176652;
+  outline-offset: 2px;
+}
+
+button:disabled {
+  opacity: .6;
+  cursor: default;
+}
+
+.status {
+  color: #176652;
+  font-size: 12px;
+}
